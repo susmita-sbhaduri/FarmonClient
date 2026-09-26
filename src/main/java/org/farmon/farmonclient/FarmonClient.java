@@ -818,6 +818,21 @@ public class FarmonClient {
         webTarget = client.target(BASE_URI).path("allServices/cropList");
         return callFarmonService(farmondto);
     }
+    public FarmonDTO callCropListForCropidService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/cropListForCropid");
+        return callFarmonService(farmondto);
+    }
+    
+    public FarmonDTO callCropCountForCropidService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/cropCountForCropid");
+        return callFarmonService(farmondto);
+    }
     public FarmonDTO callActiveCropLstService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
