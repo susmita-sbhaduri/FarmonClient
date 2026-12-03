@@ -826,11 +826,19 @@ public class FarmonClient {
         return callFarmonService(farmondto);
     }
     
-    public FarmonDTO callCropCountForCropidService(FarmonDTO farmondto) {
+    public FarmonDTO callNon0HarListCropidService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
                    .build();
-        webTarget = client.target(BASE_URI).path("allServices/cropCountForCropid");
+        webTarget = client.target(BASE_URI).path("allServices/nonZHarLstCrop");
+        return callFarmonService(farmondto);
+    }
+    
+    public FarmonDTO callZeroHarListCropidService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/zeroHarLstCrop");
         return callFarmonService(farmondto);
     }
     public FarmonDTO callActiveCropLstService(FarmonDTO farmondto) {
@@ -854,6 +862,7 @@ public class FarmonClient {
         webTarget = client.target(BASE_URI).path("allServices/nonZeroCropprod");
         return callFarmonService(farmondto);
     }
+    
     public FarmonDTO callMaxIdCropService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
@@ -883,7 +892,7 @@ public class FarmonClient {
         return callFarmonService(farmondto);
     }
     
-   
+    
     public FarmonDTO callMaxInvIdService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
@@ -922,6 +931,15 @@ public class FarmonClient {
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
                    .build();
         webTarget = client.target(BASE_URI).path("allServices/delCropCropid");
+        return callFarmonService(farmondto);
+    }
+    
+    public FarmonDTO callUpdCropForCropidService(FarmonDTO farmondto) {
+
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/updCropForCropid");
         return callFarmonService(farmondto);
     }
     
@@ -1044,6 +1062,15 @@ public class FarmonClient {
         webTarget = client.target(BASE_URI).path("allServices/maxCroprodId");
         return callFarmonService(farmondto);
     }
+    
+    public FarmonDTO callMaxProdIdForCropIdService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/maxProdidForCropId");
+        return callFarmonService(farmondto);
+    }
+    
     public FarmonDTO callAddCropProdService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
@@ -1065,6 +1092,24 @@ public class FarmonClient {
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
                    .build();
         webTarget = client.target(BASE_URI).path("allServices/delCropprodCropid");
+        return callFarmonService(farmondto);
+    }
+    
+    public FarmonDTO callDelCroprdCrpidPrdidService(FarmonDTO farmondto) {
+
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/delCroprdCrpidPrdid");
+        return callFarmonService(farmondto);
+    }
+    
+    public FarmonDTO callUpdCroprdCrpidPrdidService(FarmonDTO farmondto) {
+
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/updCroprdCrpidPrdid");
         return callFarmonService(farmondto);
     }
     
