@@ -834,6 +834,14 @@ public class FarmonClient {
         return callFarmonService(farmondto);
     }
     
+    public FarmonDTO callNon0StockCropListService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/nonZStockLstCrop");
+        return callFarmonService(farmondto);
+    }
+    
     public FarmonDTO callZeroHarListCropidService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
@@ -841,6 +849,15 @@ public class FarmonClient {
         webTarget = client.target(BASE_URI).path("allServices/zeroHarLstCrop");
         return callFarmonService(farmondto);
     }
+    
+    public FarmonDTO callZeroStockCropListService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/zeroStockLstCrop");
+        return callFarmonService(farmondto);
+    }
+    
     public FarmonDTO callActiveCropLstService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
@@ -853,6 +870,13 @@ public class FarmonClient {
                    .register(org.glassfish.jersey.jackson.JacksonFeature.class)
                    .build();
         webTarget = client.target(BASE_URI).path("allServices/cropRec");
+        return callFarmonService(farmondto);
+    }
+    public FarmonDTO callCropHarRecFirstService(FarmonDTO farmondto) {
+        client = ClientBuilder.newBuilder()
+                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+                   .build();
+        webTarget = client.target(BASE_URI).path("allServices/cropHarRecFirst");
         return callFarmonService(farmondto);
     }
     public FarmonDTO callNonzeroProdForCropService(FarmonDTO farmondto) {
@@ -983,13 +1007,13 @@ public class FarmonClient {
         return callFarmonService(farmondto);
     }
     
-    public FarmonDTO callDistinctHarInvService(FarmonDTO farmondto) {
-        client = ClientBuilder.newBuilder()
-                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
-                   .build();
-        webTarget = client.target(BASE_URI).path("allServices/distinctHarInv");
-        return callFarmonService(farmondto);
-    }
+//    public FarmonDTO callDistinctHarInvService(FarmonDTO farmondto) {
+//        client = ClientBuilder.newBuilder()
+//                   .register(org.glassfish.jersey.jackson.JacksonFeature.class)
+//                   .build();
+//        webTarget = client.target(BASE_URI).path("allServices/distinctHarInv");
+//        return callFarmonService(farmondto);
+//    }
     
     public FarmonDTO callCropsForHarInvService(FarmonDTO farmondto) {
         client = ClientBuilder.newBuilder()
